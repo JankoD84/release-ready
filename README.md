@@ -1,5 +1,7 @@
 # release-ready
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on%20GitHub-ea4aaa?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/JankoD84)
+
 **GO / CONDITIONAL GO / NO-GO for every pull request.** Deterministic rules, no AI, no external service, no data leaves your runner.
 
 ```
@@ -80,6 +82,25 @@ gh release create v1.4.0 --notes-file NOTES.md
 ```
 
 Groups conventional commits into Breaking changes (from `!` or `BREAKING CHANGE:` with its note), Features, Fixes, Performance, Security, Reverts, Docs and Other; keeps PR references; hides chore/ci/test/refactor unless `--notes-all`. Squash-merge PR titles work best.
+
+## Support this project
+
+If this project saves you time or helps improve your engineering workflows, consider supporting its continued development.
+
+Your sponsorship helps fund:
+
+- Open-source project maintenance and improvements.
+- Documentation, testing, and reliability.
+- Development infrastructure and equipment.
+- New features and independent technical research.
+
+Both monthly and one-time sponsorships are available.
+
+[Become a GitHub Sponsor](https://github.com/sponsors/JankoD84) · [Learn more about my sponsorship campaign](https://janduris.vercel.app/sponsors)
+
+Financial sponsorship is entirely optional. Bug reports, feedback, contributions, and sharing the project are also valuable ways to support this work.
+
+Thank you for supporting independent open-source development.
 
 ## About
 
